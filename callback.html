@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Tesla authorization</title></head>
+<body><h1>Tesla authorization code</h1>
+<p>Copy this code and send it back. It expires quickly.</p>
+<pre id="out" style="white-space:pre-wrap;word-break:break-all"></pre>
+<script>
+var p=new URLSearchParams(location.search);
+document.getElementById('out').textContent = p.get('code') ? 'code: '+p.get('code')+'\nstate: '+(p.get('state')||'') : (p.get('error') ? 'error: '+p.get('error')+' '+(p.get('error_description')||'') : 'No code in URL.');
+</script></body></html>
